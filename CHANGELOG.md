@@ -11,6 +11,10 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+### Changed
+
+- Docs deployment uses no caches, so that old files are never published.
+
 ### Planned
 
 - Review the Persistence classification contract (`pattern`, `persist`, `IsPrs`, and `WellFormed`) for semantic consistency and independently justified interpretation.
