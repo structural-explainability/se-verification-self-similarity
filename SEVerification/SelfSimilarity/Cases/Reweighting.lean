@@ -27,7 +27,9 @@ open SEVerification.SelfSimilarity.Cases.AddressCollision
 
 /-- Normalized nonnegative weights for two binary symbols. -/
 structure WeightedSystem where
+  /-- Probability assigned to the symbol zero. -/
   weightZero : ℚ
+  /-- Probability assigned to the symbol one. -/
   weightOne : ℚ
   zero_nonneg : 0 ≤ weightZero
   one_nonneg : 0 ≤ weightOne

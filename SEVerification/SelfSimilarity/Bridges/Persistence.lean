@@ -106,7 +106,7 @@ theorem reweight_not_preserving_not_identity :
     ⟨(fun _ => rfl), (fun hab => hab.symm), (fun hab hbc => hab.trans hbc)⟩
     (fun a b hab => by
       obtain ⟨t, hp, _⟩ := hab
-      simp [Classification.IsPrs, noPreservation] at hp)
+      simp [Classification.IsIdentityPreserving, noPreservation] at hp)
     h
 
 /-- Attractor and dynamics held fixed; only the classification changes the verdict. -/

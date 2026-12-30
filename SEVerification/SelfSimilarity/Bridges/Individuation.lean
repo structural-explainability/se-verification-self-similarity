@@ -29,8 +29,8 @@ open SE.Individuation.Structural
 @[expose] public section
 
 /-- Points represented by a symbolic address. -/
-def denotationSupport (ω : Address) : Set ℝ :=
-  {x | Represents ω x}
+def denotationSupport (ω : Address) : MathlibMini.Set ℝ :=
+  MathlibMini.Set.ofPredicate fun x => Represents ω x
 
 /-- The two address supports overlap. -/
 theorem supports_overlap :
@@ -64,10 +64,10 @@ theorem same_unit_if_success
 /-- Atoms are all reals, co-membership is equality, and an address is
 admissible when it represents some point. -/
 def pointSetting : Setting ℝ Address where
-  eligible := Set.univ
+  eligible := MathlibMini.Set.univ
   admissible := fun ω => ∃ x, Represents ω x
   support := denotationSupport
-  support_subset_eligible := fun _ _ a _ => Set.mem_univ a
+  support_subset_eligible := fun _ _ a _ => MathlibMini.Set.mem_univ a
   E := fun x y => x = y
   E_equivalence := ⟨fun _ => rfl, fun h => h.symm, fun h1 h2 => h1.trans h2⟩
 
@@ -81,11 +81,11 @@ theorem pointSetting_succeeds {ω : Address} {x : ℝ} (h : Represents ω x) :
     · intro hy
       exact represents_unique hy h
     · intro hy
-      rw [Set.mem_singleton_iff] at hy
+      rw [MathlibMini.Set.mem_singleton_iff] at hy
       rw [hy]
       exact h
   rw [hsupp]
-  refine Setting.wholeConditions_singleton_of_isolated (Set.mem_univ x) ?_
+  refine Setting.wholeConditions_singleton_of_isolated (MathlibMini.Set.mem_univ x) ?_
   intro b hb
   obtain ⟨_, _, hE⟩ := hb
   exact (congrArg Subtype.val hE).symm
@@ -101,7 +101,7 @@ theorem exists_setting_with_success :
 
 /-- A setting in which no presentation is admissible. -/
 def noAdmissibleSetting : Setting ℝ Address where
-  eligible := Set.univ
+  eligible := MathlibMini.Set.univ
   admissible := fun _ => False
   support := denotationSupport
   support_subset_eligible := fun _ h => h.elim
@@ -135,7 +135,7 @@ theorem pointSetting_support {ω : Address} {x : ℝ} (h : Represents ω x) :
   · intro hy
     exact represents_unique hy h
   · intro hy
-    rw [Set.mem_singleton_iff] at hy
+    rw [MathlibMini.Set.mem_singleton_iff] at hy
     rw [hy]
     exact h
 
@@ -151,7 +151,7 @@ theorem collision_sameUnit_in_account :
 
 /-- The collision addresses present a common set-valued referent. -/
 theorem collision_present_common_referent :
-    ∃ W : Set ℝ,
+    ∃ W : MathlibMini.Set ℝ,
       (individuationAccount ℝ Address).presents pointSetting
         oneThenZeros W ∧
       (individuationAccount ℝ Address).presents pointSetting

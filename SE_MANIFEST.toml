@@ -36,10 +36,10 @@ role = "verification"
 
 [depends]
 required = [
-  { repository = "se-theory-neutral-substrate", kind = "semantic", version = "v0.11.0" },
-  { repository = "se-theory-individuation", kind = "semantic", version = "v0.1.1" },
-  { repository = "se-theory-coreference", kind = "semantic", version = "v0.1.0" },
-  { repository = "se-theory-persistence", kind = "semantic", version = "v0.5.0" },
+  { repository = "se-theory-neutral-substrate", kind = "semantic", version = "v0.15.0" },
+  { repository = "se-theory-individuation", kind = "semantic", version = "v0.6.0" },
+  { repository = "se-theory-coreference", kind = "semantic", version = "v0.6.0" },
+  { repository = "se-theory-persistence", kind = "semantic", version = "v0.11.0" },
 ]
 optional = []
 

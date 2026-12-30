@@ -49,32 +49,32 @@ notes = [
 id = "SE-NS"
 role = "canonical-theory"
 repository = "structural-explainability/se-theory-neutral-substrate"
-version = "v0.11.0"
-url = "https://github.com/structural-explainability/se-theory-neutral-substrate/tree/v0.11.0"
+version = "v0.15.0"
+url = "https://github.com/structural-explainability/se-theory-neutral-substrate/tree/v0.15.0"
 relationship = "Abstract referential account interfaces."
 
 [[sources]]
 id = "SE-IND"
 role = "canonical-theory"
 repository = "structural-explainability/se-theory-individuation"
-version = "v0.1.1"
-url = "https://github.com/structural-explainability/se-theory-individuation/tree/v0.1.1"
+version = "v0.6.0"
+url = "https://github.com/structural-explainability/se-theory-individuation/tree/v0.6.0"
 relationship = "Structural setting, successful presentation, same-unit, and support-overlap results."
 
 [[sources]]
 id = "SE-COREF"
 role = "canonical-theory"
 repository = "structural-explainability/se-theory-coreference"
-version = "v0.1.0"
-url = "https://github.com/structural-explainability/se-theory-coreference/tree/v0.1.0"
+version = "v0.6.0"
+url = "https://github.com/structural-explainability/se-theory-coreference/tree/v0.6.0"
 relationship = "Context-indexed co-reference accounts and generated co-reference."
 
 [[sources]]
 id = "SE-PS"
 role = "canonical-theory"
 repository = "structural-explainability/se-theory-persistence"
-version = "v0.5.0"
-url = "https://github.com/structural-explainability/se-theory-persistence/tree/v0.5.0"
+version = "v0.11.0"
+url = "https://github.com/structural-explainability/se-theory-persistence/tree/v0.11.0"
 relationship = "Persistence classifications, generated identity, and presentation soundness and completeness."
 
 # ============================================================
